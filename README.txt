@@ -1,5 +1,1 @@
-Welcome to my first Git repository
-Learning Git basic commands
-This is another new change
-This change is made in master branch
-This line is modified in master.
+This line is modified in both branches and conflict resolved.
